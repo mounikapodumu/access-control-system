@@ -2,6 +2,7 @@
 
 ## Description
 Basic Java + MySQL project using JDBC to store and retrieve user data.
+Demonstrates basic CRUD operations and relational mapping using JDBC.
 
 ## Technologies
 - Java

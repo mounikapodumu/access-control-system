@@ -7,7 +7,8 @@ public class Main {
         {
             try {
             //1. CREATE CONNECTION
-                Connection conn=DriverManager.getConnection("jdbc:mysql://localhost:3306/acs", "root", "Root@123");
+                //Replace password with your local DB credentials
+                Connection conn=DriverManager.getConnection("jdbc:mysql://localhost:3306/acs", "root", "yourPassword");
 
 
             //2. INSERT USER
